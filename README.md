@@ -78,3 +78,6 @@ operate with host-controlled profiles and redacted audit events; improve from re
   second hostname resolution. Run the stdio process with network egress controls for defence in depth.
 - Stdio is local only; no remote HTTP transport or multi-user authentication is supplied.
 
+## Consultancy enquiries
+
+For an AI-assisted infrastructure diagnostics pilot or MCP integration, [Berrystock Solutions](https://berrystocksolutions.co.uk/) offers independent enterprise engineering consultancy. Integrations are scoped to approved systems and validated against agreed access and operational requirements.
