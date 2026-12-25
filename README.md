@@ -80,4 +80,4 @@ operate with host-controlled profiles and redacted audit events; improve from re
 
 ## Consultancy enquiries
 
-For an AI-assisted infrastructure diagnostics pilot or MCP integration, [Berrystock Solutions](https://berrystocksolutions.co.uk/) offers independent enterprise engineering consultancy. Integrations are scoped to approved systems and validated against agreed access and operational requirements.
+For a scoped [enterprise MCP integration or AI-assisted infrastructure diagnostics pilot](https://berrystocksolutions.co.uk/mcp-integration/), Berrystock Solutions offers independent enterprise engineering consultancy. See also [Cloudflare AI Gateway and MCP security](https://berrystocksolutions.co.uk/cloudflare-ai-security/). Integrations are scoped to approved systems and validated against agreed access and operational requirements.
