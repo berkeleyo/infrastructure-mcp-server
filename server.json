@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.berkeleyo/infrastructure-mcp-server",
+  "title": "Infrastructure MCP Server",
+  "description": "Local read-only cloud inventory, drift, configuration validation and bounded DNS/TLS/HTTP checks.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/berkeleyo/infrastructure-mcp-server",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/berkeleyo/infrastructure-mcp-server#install-and-run"
+}
