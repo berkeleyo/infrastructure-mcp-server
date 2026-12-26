@@ -68,6 +68,7 @@ For a local, authenticated [Agentgateway MCP integration](docs/AGENTGATEWAY.md),
 existing stdio server with the offline profile.
 An [Ansible collection](examples/ansible/collections/ansible_collections/berrystock/infrastructure/)
 also calls the same server over stdio.
+An [OpenTofu example](examples/opentofu/) reads the offline inventory through the same server.
 
 ## Lifecycle
 
