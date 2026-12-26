@@ -1,9 +1,11 @@
 # Infrastructure MCP Server
 
+<!-- mcp-name: io.github.berkeleyo/infrastructure-mcp-server -->
+
 An independently authored, read-only Model Context Protocol server by **berkeleyo**. It exposes
 allowlisted multi-vendor infrastructure discovery, desired-state drift analysis, validation, and
 bounded network diagnostics to compatible AI clients. Provider discovery is delegated to the
-commit-pinned `multi-vendor-infrastructure-automation` package rather than duplicated here.
+version-pinned `multi-vendor-infrastructure-automation` package rather than duplicated here.
 
 > Offline inventory and mocked network boundaries are tested. No live cloud or firewall
 > connectivity is claimed or required.
@@ -37,6 +39,18 @@ flowchart LR
 | `list_available_capabilities` | Configured capabilities without connection claims |
 
 ## Install and run
+
+Install from PyPI, and clone the repository separately for the example configuration:
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install infrastructure-mcp-server==0.1.0
+git clone https://github.com/berkeleyo/infrastructure-mcp-server.git
+cd infrastructure-mcp-server
+INFRA_MCP_CONFIG=examples/server.yaml ../.venv/bin/infrastructure-mcp-server
+```
+
+Alternatively, install from a source checkout for development:
 
 ```bash
 python3 -m venv .venv
