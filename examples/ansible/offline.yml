@@ -1,0 +1,25 @@
+- name: Inspect an offline infrastructure profile
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  tasks:
+    - name: Check profile readiness
+      berrystock.infrastructure.mcp_tool:
+        config_file: "{{ infra_config }}"
+        tool: infrastructure_health
+      register: health
+
+    - name: Discover fixture inventory
+      berrystock.infrastructure.mcp_tool:
+        config_file: "{{ infra_config }}"
+        tool: discover_infrastructure
+        arguments:
+          profile: portfolio_offline
+      register: inventory
+
+    - name: Confirm the demonstration stayed offline
+      ansible.builtin.assert:
+        that:
+          - health.result.profiles[0].mode == "offline"
+          - not health.result.profiles[0].connectivity_verified
+          - inventory.result.resources | length == 4

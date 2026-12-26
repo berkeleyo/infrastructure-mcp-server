@@ -66,6 +66,8 @@ Run the deterministic offline suite with `scripts/verify.sh`. See [RUNBOOK.md](R
 
 For a local, authenticated [Agentgateway MCP integration](docs/AGENTGATEWAY.md), use the
 existing stdio server with the offline profile.
+An [Ansible collection](examples/ansible/collections/ansible_collections/berrystock/infrastructure/)
+also calls the same server over stdio.
 
 ## Lifecycle
 

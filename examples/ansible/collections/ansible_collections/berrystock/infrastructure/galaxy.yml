@@ -1,0 +1,15 @@
+namespace: berrystock
+name: infrastructure
+version: 0.1.0
+readme: README.md
+authors:
+  - berkeleyo
+description: Ansible adapter for the read-only Infrastructure MCP Server
+license_file: LICENSE
+tags:
+  - infrastructure
+  - networking
+  - monitoring
+dependencies: {}
+repository: https://github.com/berkeleyo/infrastructure-mcp-server
+issues: https://github.com/berkeleyo/infrastructure-mcp-server/issues

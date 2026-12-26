@@ -1,0 +1,38 @@
+- import_playbook: offline.yml
+
+- name: Verify adapter failures and check mode
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  tasks:
+    - name: Check mode remains read-only
+      berrystock.infrastructure.mcp_tool:
+        config_file: "{{ infra_config }}"
+        tool: infrastructure_health
+      check_mode: true
+      register: check_result
+
+    - name: Reject an unknown profile
+      berrystock.infrastructure.mcp_tool:
+        config_file: "{{ infra_config }}"
+        tool: discover_infrastructure
+        arguments:
+          profile: nonexistent
+      register: unknown_profile
+      ignore_errors: true
+
+    - name: Reject a relative configuration path
+      berrystock.infrastructure.mcp_tool:
+        config_file: relative.yaml
+        tool: infrastructure_health
+      register: relative_config
+      ignore_errors: true
+
+    - name: Check expected results
+      ansible.builtin.assert:
+        that:
+          - not check_result.changed
+          - unknown_profile.failed
+          - unknown_profile.msg == "MCP tool failed"
+          - relative_config.failed
+          - relative_config.msg == "config_file must be an absolute path"
