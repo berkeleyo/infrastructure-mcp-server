@@ -64,6 +64,9 @@ preconfigured aliases—not arbitrary paths, hosts, URLs, or commands.
 Run the deterministic offline suite with `scripts/verify.sh`. See [RUNBOOK.md](RUNBOOK.md),
 [security](docs/SECURITY.md), and [integration](docs/INTEGRATION.md).
 
+For a local, authenticated [Agentgateway MCP integration](docs/AGENTGATEWAY.md), use the
+existing stdio server with the offline profile.
+
 ## Lifecycle
 
 **Plan → Build → Test → Deploy → Operate → Improve**: define trust boundaries and least privilege;

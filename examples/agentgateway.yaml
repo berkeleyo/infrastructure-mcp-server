@@ -1,0 +1,25 @@
+# Local-only example for agentgateway v1.8.1. Set the variables before starting.
+config:
+  adminAddr: "off"
+  readinessAddr: "off"
+  statsAddr: "off"
+  session:
+    key: "${INFRA_GATEWAY_SESSION_KEY}"
+gateways:
+  default:
+    bindAddress: 127.0.0.1
+    port: ${INFRA_GATEWAY_PORT}
+    apiKey:
+      mode: strict
+      keys:
+        - keyHash: "sha256:${INFRA_GATEWAY_KEY_HASH}"
+mcp:
+  gateways: default
+  dnsRebindingProtection: true
+  targets:
+    - name: infrastructure
+      stdio:
+        cmd: "${INFRA_MCP_COMMAND}"
+        clear_env: true
+        env:
+          INFRA_MCP_CONFIG: "${INFRA_MCP_CONFIG}"
