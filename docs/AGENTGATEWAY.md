@@ -20,7 +20,7 @@ From the repository root, in a private shell:
 
 ```sh
 export INFRA_GATEWAY_KEY="$(openssl rand -hex 32)"
-export INFRA_GATEWAY_KEY_HASH="$(python -c 'import hashlib, os; print(hashlib.sha256(os.environ["INFRA_GATEWAY_KEY"].encode()).hexdigest())')"
+export INFRA_GATEWAY_KEY_HASH="$(python3 -c 'import hashlib, os; print(hashlib.sha256(os.environ["INFRA_GATEWAY_KEY"].encode()).hexdigest())')"
 export INFRA_GATEWAY_SESSION_KEY="$(openssl rand -hex 32)"
 export INFRA_GATEWAY_PORT=43851
 export INFRA_MCP_COMMAND="$(pwd)/.venv/bin/infrastructure-mcp-server"
