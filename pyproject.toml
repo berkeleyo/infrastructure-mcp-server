@@ -14,7 +14,7 @@ dependencies = [
   "dnspython>=2.8,<3",
   "httpx>=0.28,<1",
   "mcp==2.3.0",
-  "multi-vendor-infrastructure-automation @ git+https://github.com/berkeleyo/multi-vendor-infrastructure-automation.git@711fd51e11624f1a892b6ff5cb6e6bee8832a1e4",
+  "multi-vendor-infrastructure-automation @ git+https://github.com/berrystocksolutions/multi-vendor-infrastructure-automation.git@711fd51e11624f1a892b6ff5cb6e6bee8832a1e4",
   "pydantic>=2.12,<3",
   "PyYAML>=6,<7",
 ]
